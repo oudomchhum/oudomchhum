@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Chhum Oudom 👋
 
-<!--
-**oudomchhum/oudomchhum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **Angkor University** — Web Developer, System Developer & AI Trainer.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Computer Science at Angkor University
+- 💻 Web Developer — building modern websites and web apps
+- 🛠️ System Developer — building real systems people use
+- 🤖 AI Trainer — training and working with AI
+- 🎮 Also into game development (Roblox Studio) and 3D modelling (Blender)
+
+## Projects
+
+- [Econmerce](https://github.com/oudomchhum/Econmerce) — E-commerce website (TypeScript)
+- [school-management-](https://github.com/oudomchhum/school-management-) — School management system (PHP)
+
+## Skills
+
+TypeScript · PHP · JavaScript · Web Development · System Development · AI Training · Roblox Studio (Luau) · Blender 3D · Premiere Pro · PowerShell
+
+## GitHub Stats
+
+![Chhum Oudom's GitHub stats](https://github-readme-stats.vercel.app/api?username=oudomchhum&show_icons=true&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oudomchhum&layout=compact)
+
+## Connect
+
+- GitHub: [@oudomchhum](https://github.com/oudomchhum)
