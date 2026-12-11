@@ -9,7 +9,6 @@ I build practical software — school systems, e-commerce, and games.
 |---|---|---|
 | **[School Management System](https://github.com/oudomchhum/school-management-)** | Complete system for a real English school (IELS): students, teachers, QR staff check-in, grades, fees & payments, role-based access, full Khmer/English interface | PHP · MySQL · SQLite |
 | **[CPBR Store](https://github.com/oudomchhum/cpbr-store)** | E-commerce platform with storefront, admin panel, POS, Telegram bot, and KHQR payments | React · Node.js · MongoDB |
-| **[C++ Algorithm Exercises](https://github.com/oudomchhum/cpp-algorithm-exercises)** | Beginner algorithm programs: largest number, positive/negative/zero, area, average & pass/fail, series sums, factorial | C++ |
 | **Roblox Storm System** | Supercell & tornado simulation with morphing tornadoes, hail, lightning, and tree damage | Luau · Roblox Studio |
 
 ## Tech Stack
