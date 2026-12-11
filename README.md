@@ -1,18 +1,23 @@
 # សួស្តី! Hi, I'm Chhum Oudom 👋
 
-Computer Science student at **Angkor University**, Cambodia. I build real systems and learn by making things — web apps and games.
+Computer Science student at **Angkor University**, Cambodia.
+I build practical software — school systems, e-commerce, and games.
 
-## What I'm building
+## Featured Projects
 
-- 🏫 **School Management System** — a full PHP/MySQL system for a real English school: students, teachers, attendance with QR staff check-in, grades, fees & payments, role-based permissions, and a complete Khmer/English interface.
-- 🛒 **[Econmerce](https://github.com/oudomchhum/Econmerce)** — e-commerce website built with TypeScript.
-- 🎮 **Roblox games** — a supercell & tornado storm system and a dragon-raising game in Roblox Studio (Luau).
+| Project | Description | Tech |
+|---|---|---|
+| **[School Management System](https://github.com/oudomchhum/school-management-)** | Complete system for a real English school (IELS): students, teachers, QR staff check-in, grades, fees & payments, role-based access, full Khmer/English interface | PHP · MySQL · SQLite |
+| **[CPBR Store](https://github.com/oudomchhum/cpbr-store)** | E-commerce platform with storefront, admin panel, POS, Telegram bot, and KHQR payments | React · Node.js · MongoDB |
+| **[C++ Algorithm Exercises](https://github.com/oudomchhum/cpp-algorithm-exercises)** | Beginner algorithm programs: largest number, positive/negative/zero, area, average & pass/fail, series sums, factorial | C++ |
+| **Roblox Storm System** | Supercell & tornado simulation with morphing tornadoes, hail, lightning, and tree damage | Luau · Roblox Studio |
 
-## Tech I use
+## Tech Stack
 
 **Languages:** PHP · TypeScript · JavaScript · Luau · SQL · C++
-**Tools:** MySQL · Roblox Studio · Blender · Photoshop · Git & GitHub
+**Tools & Platforms:** MySQL · MongoDB · React · Node.js · Roblox Studio · Blender · Photoshop · Git
 
 ## Connect
 
 - GitHub: [@oudomchhum](https://github.com/oudomchhum)
+- Location: Cambodia 🇰🇭
