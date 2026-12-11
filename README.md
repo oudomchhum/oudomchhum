@@ -1,28 +1,17 @@
-# Hi, I'm Chhum Oudom 👋
+# សួស្តី! Hi, I'm Chhum Oudom 👋
 
-Computer Science student at **Angkor University** — Web Developer, System Developer & AI Trainer.
+Computer Science student at **Angkor University**, Cambodia. I build real systems and learn by making things — web apps and games.
 
-## About Me
+## What I'm building
 
-- 🎓 Studying Computer Science at Angkor University
-- 💻 Web Developer — building modern websites and web apps
-- 🛠️ System Developer — building real systems people use
-- 🤖 AI Trainer — training and working with AI
-- 🎮 Also into game development (Roblox Studio) and 3D modelling (Blender)
+- 🏫 **School Management System** — a full PHP/MySQL system for a real English school: students, teachers, attendance with QR staff check-in, grades, fees & payments, role-based permissions, and a complete Khmer/English interface.
+- 🛒 **[Econmerce](https://github.com/oudomchhum/Econmerce)** — e-commerce website built with TypeScript.
+- 🎮 **Roblox games** — a supercell & tornado storm system and a dragon-raising game in Roblox Studio (Luau).
 
-## Projects
+## Tech I use
 
-- [Econmerce](https://github.com/oudomchhum/Econmerce) — E-commerce website (TypeScript)
-- [school-management-](https://github.com/oudomchhum/school-management-) — School management system (PHP)
-
-## Skills
-
-TypeScript · PHP · JavaScript · Web Development · System Development · AI Training · Roblox Studio (Luau) · Blender 3D · Premiere Pro · PowerShell
-
-## GitHub Stats
-
-![Chhum Oudom's GitHub stats](https://github-readme-stats.vercel.app/api?username=oudomchhum&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oudomchhum&layout=compact)
+**Languages:** PHP · TypeScript · JavaScript · Luau · SQL · C++
+**Tools:** MySQL · Roblox Studio · Blender · Photoshop · Git & GitHub
 
 ## Connect
 
