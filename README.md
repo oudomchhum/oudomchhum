@@ -14,7 +14,7 @@ I build practical software — school systems, e-commerce, and games.
 
 ## Tech Stack
 
-**Languages:** PHP · TypeScript · JavaScript · Luau · SQL · C++
+**Languages:** PHP · TypeScript · JavaScript · Luau · SQL
 **Tools & Platforms:** MySQL · MongoDB · React · Node.js · Roblox Studio · Blender · Photoshop · Git
 
 ## Connect
